@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\matricesGitC#\bin\Debug\net8.0\matricesGitC#.exe
+C:\Users\USUARIO\Desktop\matricesGitC#\bin\Debug\net8.0\matricesGitC#.deps.json
+C:\Users\USUARIO\Desktop\matricesGitC#\bin\Debug\net8.0\matricesGitC#.runtimeconfig.json
+C:\Users\USUARIO\Desktop\matricesGitC#\bin\Debug\net8.0\matricesGitC#.dll
+C:\Users\USUARIO\Desktop\matricesGitC#\bin\Debug\net8.0\matricesGitC#.pdb
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\matricesGitC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\matricesGitC#.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\matricesGitC#.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\matricesGitC#.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\matricesGitC#.dll
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\refint\matricesGitC#.dll
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\matricesGitC#.pdb
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\matricesGitC#.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\matricesGitC#\obj\Debug\net8.0\ref\matricesGitC#.dll
